@@ -20,6 +20,7 @@ Le point 2 bis de la version consolidée de 2026 a été comparé au texte de 20
 | Id | Document | Statut |
 |---|---|---|
 | GBPH-BOUCHER | [Guide de bonnes pratiques d'hygiène « Boucher »](https://agriculture.gouv.fr/guides-de-bonnes-pratiques-dhygiene-gbph), édition mai 1999, toujours sur la liste officielle | Pages 130, 131, 260, 261 et sommaire lus (document scanné). Aucune fiche « maturation » au sommaire |
+| IRTA-2026 | [Guia tècnica per a la producció de carn madurada en sec](https://www.irta.cat/wp-content/uploads/2026/02/Guia-tecnica-per-a-la-produccio-de-carn-madurada-en-sec.pdf), IRTA, février 2026, révisé par l'agence de santé publique de Catalogne | Lu en partie : § 2.2 (sélection, réception, conditions, durée) et suivi. En catalan. Organisme étranger : sans effet sur les limites A |
 | MLA-2019 | Guidelines for the safe production of dry aged meat | **Non consulté** (accès refusé). Cité seulement à travers l'EFSA |
 | MLA-0679 | Rapport P.PSH.0679 | **Non consulté** (accès refusé) |
 | PRIMESAFE | Ageing of beef, Victoria (Australie) | **Non consulté** (page introuvable). Cité à travers l'EFSA |

@@ -8,20 +8,22 @@ Contre-vérification : [comparaison](audits/2026-12-22/comparaison.md), [relevé
 
 ## 1. Maturation à sec : limites sanitaires
 
-Source unique : UE-853, point 2 bis. Toutes lues par l'agent principal ; **toutes « non vérifiable »** pour le vérificateur, qui n'a pas pu ouvrir le texte.
+Source unique : UE-853, point 2 bis. Toutes lues par l'agent principal. Second passage du vérificateur : [comparaison](audits/2026-12-22/comparaison-2.md). « Aveugle non garanti » : valeur concordante, mais visible dans le contexte du vérificateur, donc à confirmer par l'expert.
+
+**Champ d'application.** L'article 1er, paragraphe 5, exclut le commerce de détail, sauf fourniture à d'autres établissements (avec exceptions) ou règle nationale. Pour un boucher ou un restaurateur qui ne vend qu'au consommateur final, le point 2 bis n'est donc pas établi comme obligatoire. Le droit français reste **non consulté** (arrêté du 21 décembre 2009). L'application garde ces limites pour tous, par choix de prudence.
 
 | Paramètre | Valeur | Niveau | Contre-vérification |
 |---|---|---|---|
-| Température **de surface** | −0,5 à 3,0 °C | A | Bloqué |
-| Humidité relative | 85 % maximum, aucun minimum | A | Bloqué |
-| Circulation d'air | 0,2 à 0,5 m/s, accélération possible au début (iv) | A | Bloqué |
-| Durée | 35 jours maximum | A | Bloqué |
-| Départ du compte | Fin de la stabilisation à l'abattage, durée non définie | A | Bloqué |
-| Chargement | Température et humidité déjà atteintes (ii) | A | Bloqué |
-| Support | Suspension par l'os, ou étagère perforée avec retournement régulier hygiénique (iii) | A | Bloqué |
-| Mesure | Thermomètres et sondes d'humidité (v) | A | Bloqué |
-| Air au contact de la viande | Filtré ou traité aux UV (vi) | A | Bloqué |
-| Parage de la croûte | Dans le respect de l'hygiène (vii) | A | Bloqué |
+| Température **de surface** | −0,5 à 3,0 °C | A | Aveugle non garanti |
+| Humidité relative | 85 % maximum, aucun minimum | A | Concordant |
+| Circulation d'air | 0,2 à 0,5 m/s, accélération possible au début (iv) | A | Concordant |
+| Durée | 35 jours maximum | A | Aveugle non garanti |
+| Départ du compte | Fin de la stabilisation à l'abattage, durée non définie | A | Aveugle non garanti |
+| Chargement | Température et humidité déjà atteintes (ii) | A | Concordant |
+| Support | Suspension par l'os, ou étagère perforée avec retournement régulier hygiénique (iii) | A | Concordant |
+| Mesure | Thermomètres et sondes d'humidité (v) | A | Concordant |
+| Air au contact de la viande | Filtré ou traité aux UV (vi) | A | Concordant |
+| Parage de la croûte | Dans le respect de l'hygiène (vii) | A | Concordant |
 
 ## 2. Ce que dit l'EFSA
 
@@ -44,6 +46,24 @@ Source unique : UE-853, point 2 bis. Toutes lues par l'agent principal ; **toute
 5. **Humidité du guide Boucher (1999).** Il donne à titre indicatif un thermostat de 0 à 2 °C et 90 % d'humidité pour la chambre froide. C'est du stockage de carcasses, au-dessus du maximum de 85 % : à écarter pour la maturation à sec.
 6. **Sous vide.** Le guide Boucher indique 15 à 21 jours à 4 °C maximum, l'EFSA évalue 35 jours à 2 °C. Aucune limite de durée propre au sous-vide n'a été trouvée dans le règlement. Proposition la plus protectrice : 21 jours maximum et 2 °C, à valider par l'expert.
 7. **Cuisson du haché.** Le guide consommateur donne plus de 63 °C, la recommandation de l'Anses reprise par Santé.fr donne 70 °C à cœur. Retenu : 70 °C.
+
+8. **Cible d'humidité.** L'IRTA recommande 60 à 65 % jusqu'à 3 semaines et 60 à 70 % au-delà, sous les 75 à 85 % évalués par l'EFSA pour les moisissures. Les deux respectent le maximum légal. À trancher par l'expert ; cela remet en cause la proposition du point 2.
+9. **Température cible.** L'IRTA recommande en surface 1,0 à 2,0 °C jusqu'à 3 semaines, −0,5 à 1,5 °C au-delà. Ces cibles restent sous les 2,25 °C du point 3 : base proposée à l'expert.
+10. **Point i) du règlement.** La version française semble avoir perdu une négation. La version espagnole, citée par l'IRTA, dit que la découpe et le transport ne doivent **pas** être retardés indûment.
+
+## 3 bis. Apports du guide IRTA (niveau B)
+
+| Paramètre | Valeur |
+|---|---|
+| Fin de la stabilisation | Normalement 24 à 48 h après l'abattage, à définir par l'opérateur |
+| Avant chargement | Température de surface de la viande inférieure ou égale au réglage de l'enceinte |
+| Espacement | 3 cm minimum entre les pièces |
+| Sélection | État d'engraissement supérieur à +3, idéalement 4 ; gras bien réparti autour de la pièce |
+| Refus à la réception | Pièces perforées ou entaillées, couleur ou odeur anormale |
+| Mesure | Sondes externes étalonnées ; relier la température de l'air à celle de la surface ; cartographie de l'enceinte |
+| Durée | La plus courte possible pour le résultat voulu ; retrait du produit au-delà du maximum |
+
+Ces valeurs n'ont **pas** encore été contre-vérifiées.
 
 ## 4. Durée de qualité
 
@@ -94,8 +114,8 @@ Contexte : MONIN et OURY concluent que l'âge, le sexe et l'élevage pèsent plu
 
 ## 7. Ce que je n'ai pas trouvé
 
-- Une évaluation officielle, française ou européenne, de la maturation à domicile.
-- Une durée officielle de la stabilisation après abattage.
+- Une durée de la stabilisation dans une source de niveau A (l'IRTA, niveau B, donne 24 à 48 h).
+- Le texte français applicable au commerce de détail.
 - Une tolérance pour un écart de température ou d'humidité : la règle reste **zéro tolérance**.
 - Une source qui interdit de maturer une côte déjà tranchée : le refus sera présenté comme une règle de prudence.
 - Une source autorisant à déduire la température de surface de celle de l'air.

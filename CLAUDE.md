@@ -13,11 +13,8 @@ Application de suivi de maturation de viande bovine. Graphie exacte : MyDryMeat 
 - Priorité : sécurité sanitaire, puis sources, expérience, fonctionnalités.
 - Aucun chiffre sans source ouverte. Jamais de valeur produite par un modèle de langage. Sinon, « Données insuffisantes ».
 - Une source B ou C n'élargit jamais une limite A. En cas de contradiction, la plus protectrice s'applique et la divergence est affichée.
-- Maturation à sec : 35 jours maximum, sans exception ni réglage caché. Compte à partir de l'abattage.
-- La limite de température porte sur la **surface de la viande**, pas sur l'air.
-- Refuser : pièce tranchée, réfrigérateur ménager, date d'abattage inconnue, sonde absente.
-- Hors limites : protocole suspendu, tolérance zéro. Ne jamais déclarer une pièce saine ou sauvée.
-- Une pièce moins couverte de gras n'obtient jamais une durée plus longue.
+- Limites et règles chiffrées : `docs/regles-securite.md`, **à lire avant tout travail sur les protocoles**.
+- N'écrire **aucune valeur de protocole dans ce fichier** : il est chargé par les sous-agents et romprait l'aveugle du vérificateur.
 
 ## Contre-vérification
 - Vérificateur : `.claude/agents/verificateur-protocoles.md`. Lui donner la question et la source, jamais la valeur retenue.

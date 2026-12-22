@@ -1,0 +1,21 @@
+[
+ {"id":"Q01","param":"dry.surface_temp","min":-0.5,"max":3.0,"unit":"°C","source":"UE-853"},
+ {"id":"Q02","param":"dry.relative_humidity","min":null,"max":85,"unit":"%","source":"UE-853"},
+ {"id":"Q03","param":"dry.air_speed","min":0.2,"max":0.5,"unit":"m/s","source":"UE-853"},
+ {"id":"Q04","param":"dry.duration","min":null,"max":35,"unit":"jours","source":"UE-853"},
+ {"id":"Q05","param":"dry.duration_start","text":"fin de la période de stabilisation à l'abattage","keywords":["stabilisation"],"source":"UE-853"},
+ {"id":"Q06","param":"stabilisation.duration","text":"non défini","keywords":["non défini"],"source":"UE-853"},
+ {"id":"Q07","param":"dry.support","text":"suspendue par l'os ou étagère perforée avec retournement régulier hygiénique","keywords":["os","perfor","retourn"],"source":"UE-853"},
+ {"id":"Q08","param":"dry.preload","text":"pas de chargement avant température et humidité atteintes","keywords":["température","humidité"],"source":"UE-853"},
+ {"id":"Q09","param":"dry.air_treatment","text":"air filtré ou traité aux UV","keywords":["filtr","UV"],"source":"UE-853"},
+ {"id":"Q10","param":"dry.permeable_bag","text":"inclus dans la définition du règlement","keywords":["inclu"],"source":"UE-853"},
+ {"id":"Q11","param":"efsa.home_scope","text":"domicile exclu du périmètre","keywords":["exclu"],"source":"EFSA-7745"},
+ {"id":"Q12","param":"efsa.bag_scope","text":"maturation en sac hors périmètre","keywords":["exclu"],"source":"EFSA-7745"},
+ {"id":"Q13","param":"efsa.mycotoxin_rh","min":75,"max":85,"unit":"%","source":"EFSA-7745"},
+ {"id":"Q14","param":"efsa.mycotoxin_certainty","min":60,"max":90,"unit":"%","source":"EFSA-7745"},
+ {"id":"Q15","param":"efsa.dry_listeria_temp","min":null,"max":3,"unit":"°C","source":"EFSA-7745"},
+ {"id":"Q16","param":"efsa.dry_listeria_certainty","min":80,"max":90,"unit":"%","source":"EFSA-7745"},
+ {"id":"Q17","param":"efsa.wet_duration","min":null,"max":35,"unit":"jours","source":"EFSA-7745"},
+ {"id":"Q18","param":"efsa.wet_temp","min":null,"max":2,"unit":"°C","source":"EFSA-7745"},
+ {"id":"Q19","param":"home.fridge_temp","min":null,"max":4,"unit":"°C","source":"GBPH-CONSO"}
+]

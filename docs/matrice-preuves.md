@@ -21,9 +21,9 @@ Source unique : UE-853, point 2 bis. Toutes lues par l'agent principal. Second p
 | Départ du compte | Fin de la stabilisation à l'abattage, durée non définie | A | Aveugle non garanti |
 | Chargement | Température et humidité déjà atteintes (ii) | A | Concordant |
 | Support | Suspension par l'os, ou étagère perforée avec retournement régulier hygiénique (iii) | A | Concordant |
-| Mesure | Thermomètres et sondes d'humidité (v) | A | Concordant |
+| Mesure | Thermomètres et sondes d'humidité (v) | A | Non contrôlé : aucune question posée |
 | Air au contact de la viande | Filtré ou traité aux UV (vi) | A | Concordant |
-| Parage de la croûte | Dans le respect de l'hygiène (vii) | A | Concordant |
+| Parage de la croûte | Dans le respect de l'hygiène (vii) | A | Non contrôlé : aucune question posée |
 
 ## 2. Ce que dit l'EFSA
 

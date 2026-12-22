@@ -2,10 +2,12 @@
 
 Application de suivi de maturation de viande bovine. Graphie exacte : MyDryMeat ; identifiant : `mydrymeat`. Interface en français.
 
+**Public : professionnels uniquement** (bouchers, restaurateurs, ateliers), décision du 22 décembre 2026. Les profils « Aguerri » et « Découverte » du brief d'origine sont abandonnés : aucun parcours pour particuliers.
+
 ## État
 - Phase 0 livrée le 22 décembre 2026, en attente d'accord. Aucun code applicatif avant cet accord.
 - Travail par phases, avec un arrêt et un résumé de 10 lignes maximum à la fin de chacune.
-- Ouvert : maturation à domicile, expert référent, titulaire des droits, dépôt public à passer en privé.
+- Ouvert : expert référent, titulaire des droits, mention « fins exclusivement personnelles » incompatible avec un public professionnel, conditions d'accès à l'application.
 
 ## Règles de sécurité
 - Priorité : sécurité sanitaire, puis sources, expérience, fonctionnalités.
@@ -24,7 +26,8 @@ Application de suivi de maturation de viande bovine. Graphie exacte : MyDryMeat 
 - Statut maximal pour l'agent principal : `sourcé`. Seul un humain qualifié passe à `validé`.
 
 ## Diffusion
-- `privée` : dépôt privé, connexion obligatoire, `noindex`. Seul le propriétaire décide de passer à `publique`.
+- Dépôt GitHub public, voulu par le propriétaire (22 décembre 2026) : n'y mettre ni secret, ni donnée personnelle, ni document tiers.
+- L'application reste en diffusion `privée` : connexion obligatoire, `noindex`. Seul le propriétaire décide de passer à `publique`.
 
 ## Accès aux sources
 - EUR-Lex bloque les robots : utiliser `publications.europa.eu/resource/celex/…`.

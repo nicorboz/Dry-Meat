@@ -4,6 +4,8 @@
 
 Contre-vérification : [comparaison](audits/2026-12-22/comparaison.md), [relevé brut](audits/2026-12-22/releve-verificateur-brut.md).
 
+> **Public professionnel uniquement** depuis le 22 décembre 2026. L'avis de l'EFSA couvre les ateliers, boucheries et restaurants : l'exclusion du domicile ne concerne plus l'application. Q19 (réfrigérateur ménager) devient sans objet pour les protocoles ; le refus de cet équipement est maintenu.
+
 ## 1. Maturation à sec : limites sanitaires
 
 Source unique : UE-853, point 2 bis. Toutes lues par l'agent principal ; **toutes « non vérifiable »** pour le vérificateur, qui n'a pas pu ouvrir le texte.

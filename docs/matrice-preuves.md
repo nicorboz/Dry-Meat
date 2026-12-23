@@ -1,6 +1,6 @@
 # Matrice de preuves
 
-22 décembre 2026. Statut maximal actuel : `sourcé`. **Aucun paramètre ne peut entrer dans un protocole publié.**
+22 décembre 2026, mise à jour le 23 décembre 2026. Statut maximal actuel : `sourcé`. **Aucun paramètre ne peut entrer dans un protocole publié.**
 
 Contre-vérification : [comparaison](audits/2026-12-22/comparaison.md), [relevé brut](audits/2026-12-22/releve-verificateur-brut.md).
 
@@ -47,11 +47,13 @@ Source unique : UE-853, point 2 bis. Toutes lues par l'agent principal. Second p
 6. **Sous vide.** Le guide Boucher indique 15 à 21 jours à 4 °C maximum, l'EFSA évalue 35 jours à 2 °C. Aucune limite de durée propre au sous-vide n'a été trouvée dans le règlement. Proposition la plus protectrice : 21 jours maximum et 2 °C, à valider par l'expert.
 7. **Cuisson du haché.** Le guide consommateur donne plus de 63 °C, la recommandation de l'Anses reprise par Santé.fr donne 70 °C à cœur. Retenu : 70 °C.
 
-8. **Cible d'humidité.** L'IRTA recommande 60 à 65 % jusqu'à 3 semaines et 60 à 70 % au-delà, sous les 75 à 85 % évalués par l'EFSA pour les moisissures. Les deux respectent le maximum légal. À trancher par l'expert ; cela remet en cause la proposition du point 2.
-9. **Température cible.** L'IRTA recommande en surface 1,0 à 2,0 °C jusqu'à 3 semaines, −0,5 à 1,5 °C au-delà. Ces cibles restent sous les 2,25 °C du point 3 : base proposée à l'expert.
+8. **Cible d'humidité (tranché : IRTA écarté, 75 à 85 % conservé).** L'IRTA recommande 60 à 65 % jusqu'à 3 semaines et 60 à 70 % au-delà, sous les 75 à 85 % évalués par l'EFSA pour les moisissures. Le guide s'écarte nettement du protocole de base : le propriétaire a décidé le 23 décembre 2026 de ne pas l'utiliser. La proposition du point 2 est maintenue.
+9. **Température cible (sans objet : IRTA écarté).** L'IRTA recommande en surface 1,0 à 2,0 °C jusqu'à 3 semaines, −0,5 à 1,5 °C au-delà. Ces cibles ne servent plus de base. La question du point 3 reste posée à l'expert.
 10. **Point i) du règlement.** La version française semble avoir perdu une négation. La version espagnole, citée par l'IRTA, dit que la découpe et le transport ne doivent **pas** être retardés indûment.
 
-## 3 bis. Apports du guide IRTA (niveau B)
+## 3 bis. Guide IRTA : écarté, conservé pour mémoire
+
+**Aucune de ces valeurs ne doit entrer dans l'application** (décision du 23 décembre 2026).
 
 | Paramètre | Valeur |
 |---|---|
@@ -114,7 +116,7 @@ Contexte : MONIN et OURY concluent que l'âge, le sexe et l'élevage pèsent plu
 
 ## 7. Ce que je n'ai pas trouvé
 
-- Une durée de la stabilisation dans une source de niveau A (l'IRTA, niveau B, donne 24 à 48 h).
+- Une durée de la stabilisation dans une source de niveau A (la durée donnée par l'IRTA est écartée).
 - Le texte français applicable au commerce de détail.
 - Une tolérance pour un écart de température ou d'humidité : la règle reste **zéro tolérance**.
 - Une source qui interdit de maturer une côte déjà tranchée : le refus sera présenté comme une règle de prudence.

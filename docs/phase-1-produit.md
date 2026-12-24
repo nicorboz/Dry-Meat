@@ -1,6 +1,6 @@
 # Phase 1 : produit et design
 
-23 décembre 2026. En attente du choix d'une direction artistique.
+23 décembre 2026. En attente du choix d'une direction artistique (sections 6 et 7).
 
 Aucun entretien ni test utilisateur n'a été mené : les parcours ci-dessous sont des **hypothèses** tirées du brief, à confronter à l'usage dans l'établissement.
 
@@ -85,6 +85,8 @@ Les alertes n'ont pas d'entrée à part : elles s'affichent en tête de « En co
 
 ## 6. Trois directions, même écran
 
+**Écartées le 24 décembre 2026** par le propriétaire : « plus profond et plus détaillé » demandé. Voir la section 7.
+
 | | A. Le cadran | B. La coupe | C. L'estampille |
 |---|---|---|---|
 | Idée | Un instrument d'horloger | La matière de la pièce | Le tampon et le papier du boucher |
@@ -98,3 +100,20 @@ Les alertes n'ont pas d'entrée à part : elles s'affichent en tête de « En co
 **Recommandation : A**, la plus fidèle au brief (« le calme d'un atelier d'horloger »), en gardant les valeurs dans une police épaisse. Si la rapidité de lecture en chambre froide passe avant tout, choisir C.
 
 Les maquettes utilisent un lot et des relevés fictifs, signalés comme tels. Les logotypes et icônes n'ont fait l'objet d'aucune recherche d'antériorité : à faire avant tout dépôt de marque.
+
+## 7. Deuxième proposition
+
+24 décembre 2026. Même écran, contenu enrichi : relevés sur 18 jours, poids, gestes du jour, étapes, sources consultables. Images de synthèse calculées pour MyDryMeat, sans photo ni image tierce.
+
+| | D. La complication | E. La chambre |
+|---|---|---|
+| Idée | Un cadran guilloché sous émail | La pièce dans la pénombre de la chambre |
+| Couleurs | Pétrole profond, acier, cuivre | Noir froid, ivoire, rose de chair, bleu de givre |
+| Titres et texte | Marcellus, Figtree | Gloock, Schibsted Grotesk |
+| Temps qui passe | Aiguille : dix degrés par jour ; trois compteurs pour les relevés | La pièce fonce et sa croûte se marque, du jour 1 au jour 35 |
+| Force | Tout se lit sur un seul objet | La plus immédiate, la plus proche du métier |
+| Limite | Le cadran demande un court apprentissage | L'image ne représente qu'une pièce : il en faudra une par type de pièce |
+
+L'image de la direction E illustre le temps. Elle ne montre ni l'état réel de la pièce, ni une race, et la mention doit rester à l'écran.
+
+**Recommandation : E.**
